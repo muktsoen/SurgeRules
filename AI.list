@@ -1,7 +1,7 @@
 # AI 分流规则（上游每日自动同步）
-# 上游来源：QuixoticHeart 260 + ddgksf2013 78 + skk.moe 60 + blackmatrix7(Facebook) 570 + VPSDance 350
-# 更新时间：2026-11-30 09:51:12（北京时间）
-# 规则总数：1029（上游去重后 1025，自定义 4）
+# 上游来源：QuixoticHeart 260 + ddgksf2013 78 + skk.moe 61 + blackmatrix7(Facebook) 570 + VPSDance 352
+# 更新时间：2026-12-01 17:18:18（北京时间）
+# 规则总数：1032（上游去重后 1028，自定义 4）
 
 DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
 DOMAIN,ai.google.dev
@@ -293,6 +293,7 @@ DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io
 DOMAIN-SUFFIX,edgeservices.bing.com
 DOMAIN-SUFFIX,azureedge.net
 DOMAIN-SUFFIX,imgix.net
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,claude.site
 DOMAIN,cloud.zed.dev
 DOMAIN,openrouter.ai
@@ -1027,6 +1028,8 @@ DOMAIN-SUFFIX,v0.dev
 PROCESS-NAME,Windsurf
 PROCESS-NAME,Windsurf.exe
 PROCESS-NAME,windsurf
+DOMAIN-SUFFIX,grokusercontent.com
+DOMAIN-SUFFIX,spacexsi.com
 DOMAIN-SUFFIX,you.com
 
 # ===== 自定义规则（自动同步会保留此区域内容） =====
