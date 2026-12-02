@@ -1,8 +1,8 @@
 # China 分流规则（上游每日自动同步）
-# 上游来源：QuixoticHeart(cn) 107783 + QuixoticHeart(cncidr) 18331 + VirgilClyne(ASN.China) 5076
+# 上游来源：QuixoticHeart(cn) 107783 + QuixoticHeart(cncidr) 18322 + VirgilClyne(ASN.China) 5076
 # 备注：cn.list 不含跨国网络服务提供商在中国大陆可直连的域名
-# 更新时间：2026-12-01 17:18:44（北京时间）
-# 规则总数：131193（上游去重后 131190，自定义 3）
+# 更新时间：2026-12-02 23:59:14（北京时间）
+# 规则总数：131184（上游去重后 131181，自定义 3）
 
 DOMAIN-SUFFIX,0.xn--czrs0t
 DOMAIN-SUFFIX,0.xn--unup4y
@@ -108256,7 +108256,7 @@ IP-CIDR,103.141.128.0/23,no-resolve
 IP-CIDR,103.141.186.0/23,no-resolve
 IP-CIDR,103.141.242.0/23,no-resolve
 IP-CIDR,103.141.58.0/23,no-resolve
-IP-CIDR,103.142.102.0/24,no-resolve
+IP-CIDR,103.142.102.0/23,no-resolve
 IP-CIDR,103.142.122.0/23,no-resolve
 IP-CIDR,103.142.128.0/23,no-resolve
 IP-CIDR,103.142.154.0/23,no-resolve
@@ -109713,6 +109713,7 @@ IP-CIDR,103.85.164.0/22,no-resolve
 IP-CIDR,103.85.168.0/21,no-resolve
 IP-CIDR,103.85.176.0/22,no-resolve
 IP-CIDR,103.85.186.0/23,no-resolve
+IP-CIDR,103.85.20.0/22,no-resolve
 IP-CIDR,103.85.44.0/22,no-resolve
 IP-CIDR,103.85.48.0/22,no-resolve
 IP-CIDR,103.85.84.0/22,no-resolve
@@ -111136,8 +111137,6 @@ IP-CIDR,134.175.0.0/16,no-resolve
 IP-CIDR,134.49.240.0/22,no-resolve
 IP-CIDR,134.75.107.10/31,no-resolve
 IP-CIDR,134.75.107.14/31,no-resolve
-IP-CIDR,135.84.80.0/22,no-resolve
-IP-CIDR,136.143.176.0/23,no-resolve
 IP-CIDR,136.143.186.0/23,no-resolve
 IP-CIDR,136.143.188.0/22,no-resolve
 IP-CIDR,137.59.59.0/24,no-resolve
@@ -111724,10 +111723,6 @@ IP-CIDR,165.101.244.0/23,no-resolve
 IP-CIDR,165.101.4.0/23,no-resolve
 IP-CIDR,165.101.66.0/23,no-resolve
 IP-CIDR,165.101.70.0/24,no-resolve
-IP-CIDR,165.173.128.0/23,no-resolve
-IP-CIDR,165.173.174.0/23,no-resolve
-IP-CIDR,165.173.179.0/24,no-resolve
-IP-CIDR,165.173.180.0/22,no-resolve
 IP-CIDR,165.99.4.0/24,no-resolve
 IP-CIDR,166.111.0.0/16,no-resolve
 IP-CIDR,167.139.0.0/16,no-resolve
@@ -111924,7 +111919,6 @@ IP-CIDR,176.97.217.0/24,no-resolve
 IP-CIDR,177.201.160.0/19,no-resolve
 IP-CIDR,177.203.224.0/19,no-resolve
 IP-CIDR,177.203.96.0/19,no-resolve
-IP-CIDR,178.214.214.0/24,no-resolve
 IP-CIDR,178.219.5.0/24,no-resolve
 IP-CIDR,178.236.234.0/24,no-resolve
 IP-CIDR,178.236.38.0/23,no-resolve
@@ -112114,7 +112108,6 @@ IP-CIDR,199.19.22.0/24,no-resolve
 IP-CIDR,199.190.46.0/24,no-resolve
 IP-CIDR,199.244.144.0/24,no-resolve
 IP-CIDR,199.65.192.0/21,no-resolve
-IP-CIDR,199.67.64.0/23,no-resolve
 IP-CIDR,2.56.255.0/24,no-resolve
 IP-CIDR,2.58.242.0/24,no-resolve
 IP-CIDR,2.58.86.0/24,no-resolve
@@ -114891,7 +114884,6 @@ IP-CIDR,79.182.118.0/24,no-resolve
 IP-CIDR,8.128.0.0/10,no-resolve
 IP-CIDR,8.25.82.0/24,no-resolve
 IP-CIDR,8.38.121.0/24,no-resolve
-IP-CIDR,8.39.54.0/23,no-resolve
 IP-CIDR,8.45.176.0/24,no-resolve
 IP-CIDR,8.45.52.0/24,no-resolve
 IP-CIDR,8.48.85.0/24,no-resolve
@@ -126061,8 +126053,7 @@ IP-CIDR6,2a13:aac4::/32,no-resolve
 IP-CIDR6,2a13:b487:1101::/48,no-resolve
 IP-CIDR6,2a13:b487:1102::/48,no-resolve
 IP-CIDR6,2a13:b487:1106::/47,no-resolve
-IP-CIDR6,2a13:b487:1200::/44,no-resolve
-IP-CIDR6,2a13:b487:1220::/43,no-resolve
+IP-CIDR6,2a13:b487:1200::/42,no-resolve
 IP-CIDR6,2a13:e5c0:ee02::/48,no-resolve
 IP-CIDR6,2a14:5f04::/30,no-resolve
 IP-CIDR6,2a14:67c1:a125::/48,no-resolve
