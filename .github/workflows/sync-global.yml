@@ -1,0 +1,117 @@
+name: Sync Global rules
+
+on:
+  schedule:
+    # 每天 UTC 20:00（北京时间次日 04:00）运行一次
+    - cron: "0 20 * * *"
+  workflow_dispatch:  # 允许在 Actions 页面手动触发
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch upstream and merge with custom rules
+        run: |
+          curl -sL "https://raw.githubusercontent.com/QuixoticHeart/rule-set/refs/heads/ruleset/surge/gfw.list" -o /tmp/gfw.list
+          curl -sL "https://raw.githubusercontent.com/QuixoticHeart/rule-set/refs/heads/ruleset/surge/proxy.list" -o /tmp/proxy.list
+          python3 - <<'EOF'
+          import os
+          from datetime import datetime, timezone, timedelta
+
+          MARKER = "# ===== 自定义规则（自动同步会保留此区域内容） ====="
+          SOURCES = [
+              ("/tmp/gfw.list", "gfw.list"),
+              ("/tmp/proxy.list", "proxy.list"),
+          ]
+          # Surge IP 规则的 no-resolve 是行为选项，不是策略列，必须保留。
+          KEEP_OPTIONS = {"no-resolve"}
+
+          def normalize(line):
+              parts = [p.strip() for p in line.strip().split(",") if p.strip()]
+              if len(parts) < 2:
+                  return None
+              rule = parts[:2]
+              for extra in parts[2:]:
+                  if extra.lower() in KEEP_OPTIONS:
+                      rule.append(extra)
+              return ",".join(rule)
+
+          def read_rules(path):
+              rules = []
+              with open(path) as f:
+                  for line in f:
+                      line = line.strip()
+                      if not line or line.startswith("#"):
+                          continue
+                      rule = normalize(line)
+                      if rule:
+                          rules.append(rule)
+              return rules
+
+          # 1. 上游规则：gfw 在前、proxy 在后，按规范化后的整行去重。
+          #    同值不同类型（如 DOMAIN-SUFFIX 与 DOMAIN-KEYWORD）都保留；
+          #    不折叠父级后缀，不丢 KEYWORD / IP / PROCESS-NAME。
+          upstream, seen, counts = [], set(), {}
+          for path, name in SOURCES:
+              lines = read_rules(path)
+              counts[name] = len(lines)
+              for rule in lines:
+                  if rule not in seen:
+                      seen.add(rule)
+                      upstream.append(rule)
+
+          # 2. 旧文件中的自定义规则（保留区内容；兼容没有保留区的旧文件）
+          custom = []
+          if os.path.exists("rules/Global.list"):
+              with open("rules/Global.list") as f:
+                  old = [l.rstrip("\n") for l in f]
+              if MARKER in old:
+                  custom = [l for l in old[old.index(MARKER) + 1:]
+                            if l.strip() and not l.startswith("#")]
+              else:
+                  custom = [l for l in old
+                            if l.strip() and not l.startswith("#") and normalize(l) not in seen]
+              custom = [c for c in custom if normalize(c) not in seen]
+
+          total = len(upstream) + len(custom)
+          bj = timezone(timedelta(hours=8))
+          now = datetime.now(bj).strftime("%Y-%m-%d %H:%M:%S")
+          src_info = " + ".join(f"{name} {counts[name]}" for _, name in SOURCES)
+
+          # 3. 写文件：头部信息 + 上游规则 + 自定义保留区
+          out = [
+              "# Global 分流规则（上游 QuixoticHeart/rule-set gfw.list + proxy.list，每日自动合并去重）",
+              f"# 上游来源：{src_info}",
+              f"# 更新时间：{now}（北京时间）",
+              f"# 规则总数：{total}（上游去重后 {len(upstream)}，自定义 {len(custom)}）",
+              "",
+              *upstream,
+              "",
+              MARKER,
+              *custom,
+          ]
+          with open("rules/Global.list", "w") as f:
+              f.write("\n".join(out) + "\n")
+          print(f"upstream={len(upstream)} custom={len(custom)} total={total} sources={src_info}")
+          EOF
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rules/Global.list
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: 自动同步上游 Global 规则"
+            for i in 1 2 3 4 5; do
+              git push && exit 0
+              echo "Push conflict, rebasing and retrying ($i/5)..."
+              sleep $(( RANDOM % 10 + 2 ))
+              git pull --rebase origin main
+            done
+            git push
+          fi
