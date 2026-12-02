@@ -6,7 +6,7 @@
 
 ```
 rules/            分流规则（.list，供 Surge RULE-SET 订阅）
-China.list        例外：留在根目录（同步脚本也写根目录），见下方说明
+rules/China-0*.list  China 分流，因 Surge 单文件上限拆成 4 片，见下方说明
 *.sgmodule        模块（保持根目录：Surge 安装模块时地址已固化，移动会断更新）
 *.js              模块配套脚本（与模块同根目录，模块内以 URL 引用）
 Anisette.json     杂项数据
@@ -16,7 +16,7 @@ vowifi-country-rules.yaml
 
 新增规则一律放 `rules/`。`*.sgmodule` 与脚本留在根目录不动。
 
-**China.list 为什么在根目录**：这份列表约 131k 条、3.6 MB。改版时移到 `rules/` 后，Surge iOS 拉取新地址持续失败（external resources 报 `The file does not exist`，强制刷新后仍不加载，`match_rule` 无法命中），换回根目录旧地址立刻恢复。暂时保留根目录兼容地址与根目录文件（同步脚本直接写根目录），待查清 Surge 的拉取上限后再迁移。`rules/` 下不再放副本，避免两份不同步。
+**China 为什么拆成 4 片**：整份规则约 131k 条、3.6 MB。Surge 对单个 rule-set 有体积上限，放在 `rules/` 下的整份文件任何地址都加载不出来（raw、jsdelivr、加查询参数均失败，规则不生效直接落到 FINAL）。按 1/4 拆分后每片约 870 KB，实测四片全部加载成功。同步脚本自动写入 `rules/China-01..04.list`，自定义规则保留在最后一片的保留区。
 
 ## rules/
 
@@ -24,7 +24,7 @@ vowifi-country-rules.yaml
 | --- | --- | --- |
 | AI.list | AI 服务分流 | 每日自动合并 QuixoticHeart / ddgksf2013 / skk.moe / blackmatrix7 / VPSDance，保留自定义区 |
 | Apple.list | Apple 服务分流 | 每日自动合并 QuixoticHeart |
-| China.list | 国内直连 | 每日自动合并 QuixoticHeart + VirgilClyne（根目录同名文件） |
+| China-01..04.list | 国内直连（分 4 片） | 每日自动合并 QuixoticHeart + VirgilClyne |
 | Emby.list | Emby 服务器 | 每日自动合并 blackmatrix7 |
 | Oracle.list | Oracle 云 | 每日自动合并 |
 | PayPal.list | PayPal | 每日自动合并 blackmatrix7 + QuixoticHeart |
@@ -41,4 +41,4 @@ vowifi-country-rules.yaml
 https://raw.githubusercontent.com/muktsoen/SurgeRules/main/rules/<文件名>
 ```
 
-China.list 例外，仍为 `https://raw.githubusercontent.com/muktsoen/SurgeRules/main/China.list`。
+China 分 4 片：`rules/China-01.list` … `rules/China-04.list`，四条 RULE-SET 都要保留。
