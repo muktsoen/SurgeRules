@@ -6,7 +6,7 @@
 
 ```
 rules/            分流规则（.list，供 Surge RULE-SET 订阅）
-China.list        例外：留在根目录，见下方说明
+China.list        例外：留在根目录（同步脚本也写根目录），见下方说明
 *.sgmodule        模块（保持根目录：Surge 安装模块时地址已固化，移动会断更新）
 *.js              模块配套脚本（与模块同根目录，模块内以 URL 引用）
 Anisette.json     杂项数据
@@ -16,7 +16,7 @@ vowifi-country-rules.yaml
 
 新增规则一律放 `rules/`。`*.sgmodule` 与脚本留在根目录不动。
 
-**China.list 为什么在根目录**：这份列表约 131k 条、3.6 MB。改版时移到 `rules/` 后，Surge iOS 拉取新地址持续失败（external resources 报 `The file does not exist`，强制刷新后仍不加载，`match_rule` 无法命中），换回根目录旧地址立刻恢复。暂时保留根目录兼容地址，待查清 Surge 的拉取上限后再迁移。仓库内 `rules/China.list` 与根目录 `China.list` 内容相同，以根目录那份为准（同步脚本写根目录）。
+**China.list 为什么在根目录**：这份列表约 131k 条、3.6 MB。改版时移到 `rules/` 后，Surge iOS 拉取新地址持续失败（external resources 报 `The file does not exist`，强制刷新后仍不加载，`match_rule` 无法命中），换回根目录旧地址立刻恢复。暂时保留根目录兼容地址与根目录文件（同步脚本直接写根目录），待查清 Surge 的拉取上限后再迁移。`rules/` 下不再放副本，避免两份不同步。
 
 ## rules/
 
