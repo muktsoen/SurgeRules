@@ -1,0 +1,40 @@
+name: Sync Global rules
+
+on:
+  schedule:
+    # 每天 UTC 20:00（北京时间次日 04:00）运行一次
+    - cron: "0 20 * * *"
+  workflow_dispatch:  # 允许在 Actions 页面手动触发
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch upstream lists
+        run: |
+          curl -fsSL "https://raw.githubusercontent.com/QuixoticHeart/rule-set/refs/heads/ruleset/surge/gfw.list" -o /tmp/gfw.list
+          curl -fsSL "https://raw.githubusercontent.com/QuixoticHeart/rule-set/refs/heads/ruleset/surge/proxy.list" -o /tmp/proxy.list
+
+      - name: Merge and deduplicate with custom rules
+        run: python3 .github/scripts/sync-global.py /tmp/gfw.list /tmp/proxy.list rules/Global.list
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rules/Global.list
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: 自动同步上游 Global 规则"
+            for i in 1 2 3 4 5; do
+              git push && exit 0
+              echo "Push conflict, rebasing and retrying ($i/5)..."
+              sleep $(( RANDOM % 10 + 2 ))
+              git pull --rebase origin main
+            done
+            git push
+          fi
