@@ -74,8 +74,8 @@ jobs:
 
           # 2. 旧文件中的自定义规则（保留区内容；兼容没有保留区的旧文件）
           custom = []
-          if os.path.exists("PayPal.list"):
-              with open("PayPal.list") as f:
+          if os.path.exists("rules/PayPal.list"):
+              with open("rules/PayPal.list") as f:
                   old = [l.rstrip("\n") for l in f]
               if MARKER in old:
                   custom = [l for l in old[old.index(MARKER) + 1:]
@@ -102,7 +102,7 @@ jobs:
               MARKER,
               *custom,
           ]
-          with open("PayPal.list", "w") as f:
+          with open("rules/PayPal.list", "w") as f:
               f.write("\n".join(out) + "\n")
           print(f"upstream={len(upstream)} custom={len(custom)} total={total}")
           EOF
@@ -111,7 +111,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add PayPal.list
+          git add rules/PayPal.list
           if ! git diff --cached --quiet; then
             git commit -m "chore: 自动同步上游 PayPal 规则"
             for i in 1 2 3 4 5; do
