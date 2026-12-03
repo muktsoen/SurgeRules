@@ -22,7 +22,7 @@ vowifi-country-rules.yaml
 | AI.list | AI 服务分流 | 每日自动合并 QuixoticHeart / ddgksf2013 / skk.moe / blackmatrix7 / VPSDance，保留自定义区 |
 | Apple.list | Apple 服务分流 | 每日自动合并 QuixoticHeart |
 | Emby.list | Emby 服务器 | 每日自动合并 blackmatrix7 |
-| Global.list | Global 分流 | 每日自动合并 QuixoticHeart 的 gfw.list + proxy.list，去重，保留自定义区 |
+| Global.list | Global 分流 | 每日自动合并 QuixoticHeart 的 gfw.list + proxy.list，去重，去掉已被现网 Global 之前列表覆盖的重复规则，保留自定义区 |
 | Oracle.list | Oracle 云 | 每日自动合并 |
 | PayPal.list | PayPal | 每日自动合并 blackmatrix7 + QuixoticHeart |
 | Manga.list | 漫画站 | 手动维护 |
