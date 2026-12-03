@@ -15,8 +15,6 @@ vowifi-country-rules.yaml
 
 新增规则一律放 `rules/`。`*.sgmodule` 与脚本留在根目录不动。
 
-**China 为什么不在本仓库**：整份国内规则约 131k 条、3.6 MB。实测 Surge 对单个 rule-set 有规则条数上限（32k 条可用，110k 条不加载），放哪个地址、什么文件名都一样，规则不生效直接落到 FINAL。因此国内分流改用上游小列表 `ACL4SSR/ChinaDomain`（约 640 条）+ 内置 `GEOIP,CN` 兜底，仓库不再保存大文件。
-
 ## rules/
 
 | 文件 | 用途 | 更新方式 |
@@ -39,5 +37,3 @@ vowifi-country-rules.yaml
 ```
 https://raw.githubusercontent.com/muktsoen/SurgeRules/main/rules/<文件名>
 ```
-
-China 不在本仓库：Surge 配置里用 `ACL4SSR/ChinaDomain` + `GEOIP,CN,DIRECT`。
