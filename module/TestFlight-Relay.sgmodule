@@ -1,0 +1,8 @@
+#!name=TestFlight Relay（区域可选）
+#!desc=TestFlight 中转。编辑本模块时在 storefront 一栏选区域：143441=美国，143465=中国，device=跟随 TestFlight 客户端。需配合 TestFlight-Relay-storefront.js（放在 Surge 配置目录）。
+#!arguments=storefront:143441
+#!arguments-desc=storefront：143441 美国／143465 中国／device 跟随设备；也可填完整值如 143441-19,29。
+
+[Script]
+TF-Relay = type=http-request,pattern=^http://tf-relay\.test(?::8799)?/,requires-body=true,timeout=60,debug=true,script-path=TestFlight-Relay-storefront.js,argument="storefront={{{storefront}}}"
+TF-Relay-Refresh = type=cron,cronexp="0 */5 * * *",timeout=300,wake-system=true,script-path=TestFlight-Relay-storefront.js,argument="storefront={{{storefront}}}"
