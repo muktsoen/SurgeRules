@@ -6,14 +6,15 @@
 
 ```
 rules/            分流规则（.list，供 Surge RULE-SET 订阅）
-*.sgmodule        模块（保持根目录：Surge 安装模块时地址已固化，移动会断更新）
-*.js              模块配套脚本（与模块同根目录，模块内以 URL 引用）
+module/           模块（2026-12-06 起新增模块一律放这里）+ 配套脚本
+*.sgmodule        2026-12-06 之前的老模块（地址已固化，留根目录不动）
+*.js              老模块的配套脚本
 Anisette.json     杂项数据
 vowifi-country-rules.yaml
 .github/          GitHub Actions：上游规则每日/每周自动合并
 ```
 
-新增规则一律放 `rules/`。`*.sgmodule` 与脚本留在根目录不动。
+新增规则放 `rules/`；新增模块放 `module/`。老模块与大根目录脚本保持原地，不要移动。
 
 ## rules/
 
@@ -36,4 +37,16 @@ vowifi-country-rules.yaml
 
 ```
 https://raw.githubusercontent.com/muktsoen/SurgeRules/main/rules/<文件名>
+```
+
+## module/
+
+| 文件 | 用途 |
+| --- | --- |
+| `TestFlight-Relay.sgmodule` | TestFlight 中转，`storefront` 参数可选美区（143441）/ 国区（143465）/ 跟随设备 |
+
+订阅地址：
+
+```
+https://raw.githubusercontent.com/muktsoen/SurgeRules/main/module/<文件名>
 ```
