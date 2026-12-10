@@ -1,6 +1,6 @@
 # Emby 分流规则（上游 blackmatrix7/ios_rule_script，每日自动同步）
-# 更新时间：2026-12-10 16:46:14（北京时间）
-# 规则总数：64（上游 52，自定义 12）
+# 更新时间：2026-12-11 00:55:38（北京时间）
+# 规则总数：65（上游 52，自定义 13）
 
 DOMAIN,emby.enjoyit.eu.org
 DOMAIN,emby.lcloud.wiki
@@ -68,3 +68,4 @@ DOMAIN-SUFFIX,emos.lol
 DOMAIN-SUFFIX,shrekmedia.org
 DOMAIN-SUFFIX,kongcheng666.dpdns.org
 DOMAIN,random.ouonet.org
+DOMAIN,cf.imetyou.top
