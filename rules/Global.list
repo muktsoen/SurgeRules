@@ -1,6 +1,6 @@
 # Global 分流规则（上游 QuixoticHeart/rule-set 的 gfw.list + proxy.list，每日自动同步）
-# 更新时间：2026-12-07 09:31:59（北京时间）
-# 上游并集：30385 条；去掉已被前置列表覆盖：3786 条；自定义：0 条；最终：26599 条
+# 更新时间：2026-12-11 17:53:53（北京时间）
+# 上游并集：30390 条；去掉已被前置列表覆盖：3786 条；自定义：0 条；最终：26604 条
 
 DOMAIN,1password.drift.click
 DOMAIN,adobeereg.com
@@ -105,6 +105,9 @@ DOMAIN,store.ui.com.cn
 DOMAIN,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 DOMAIN,tesla-cdn.thron.com
 DOMAIN,testflight.apple.com
+DOMAIN,time.chu.nrc.ca
+DOMAIN,time.smg.gov.mo
+DOMAIN,time.ufe.cz
 DOMAIN,translomatic.foxfortmobile.com
 DOMAIN,ubisoft.siteintercept.qualtrics.com
 DOMAIN,ut1-time.colorado.edu
@@ -18728,6 +18731,8 @@ DOMAIN-SUFFIX,qwant.com
 DOMAIN-SUFFIX,qwant.de
 DOMAIN-SUFFIX,qwant.fr
 DOMAIN-SUFFIX,qwant.it
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qx.net
 DOMAIN-SUFFIX,qxbbs.org
 DOMAIN-SUFFIX,qysg.cc
