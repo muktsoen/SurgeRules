@@ -1,7 +1,7 @@
 # AI 分流规则（上游每日自动同步）
-# 上游来源：QuixoticHeart 269 + ddgksf2013 78 + skk.moe 61 + blackmatrix7(Facebook) 570 + VPSDance 355
-# 更新时间：2026-12-10 16:44:46（北京时间）
-# 规则总数：1037（上游去重后 1033，自定义 4）
+# 上游来源：QuixoticHeart 271 + ddgksf2013 78 + skk.moe 61 + blackmatrix7(Facebook) 570 + VPSDance 355
+# 更新时间：2026-12-11 18:00:20（北京时间）
+# 规则总数：1039（上游去重后 1035，自定义 4）
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,ai.google.dev
@@ -232,6 +232,8 @@ DOMAIN-SUFFIX,poecdn.net
 DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 DOMAIN-SUFFIX,qoder.com
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
 DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sider.ai
