@@ -1,6 +1,6 @@
 # Global 分流规则（上游 QuixoticHeart/rule-set 的 gfw.list + proxy.list，每日自动同步）
-# 更新时间：2026-12-14 16:48:00（北京时间）
-# 上游并集：30392 条；去掉已被前置列表覆盖：3789 条；自定义：0 条；最终：26603 条
+# 更新时间：2026-12-16 17:00:16（北京时间）
+# 上游并集：30396 条；去掉已被前置列表覆盖：3789 条；自定义：0 条；最终：26607 条
 
 DOMAIN,1password.drift.click
 DOMAIN,adobeereg.com
@@ -1521,6 +1521,7 @@ DOMAIN-SUFFIX,alexanderstreet.com
 DOMAIN-SUFFIX,alexlur.org
 DOMAIN-SUFFIX,alfa.me
 DOMAIN-SUFFIX,alfabank.ru
+DOMAIN-SUFFIX,alfabank.sale
 DOMAIN-SUFFIX,alfabank.st
 DOMAIN-SUFFIX,alfadirect.ru
 DOMAIN-SUFFIX,alfera.com.my
@@ -5961,6 +5962,7 @@ DOMAIN-SUFFIX,dastrassi.org
 DOMAIN-SUFFIX,dat.foundation
 DOMAIN-SUFFIX,data-tscbank.ru
 DOMAIN-SUFFIX,data.com
+DOMAIN-SUFFIX,data.flurry.com
 DOMAIN-SUFFIX,data18.com
 DOMAIN-SUFFIX,databank.ru
 DOMAIN-SUFFIX,datacloudmy.com
@@ -21543,6 +21545,7 @@ DOMAIN-SUFFIX,t-j.ru
 DOMAIN-SUFFIX,t-ofp.ru
 DOMAIN-SUFFIX,t-pulse.ru
 DOMAIN-SUFFIX,t-splines.com
+DOMAIN-SUFFIX,t-static-wv.ru
 DOMAIN-SUFFIX,t-static.ru
 DOMAIN-SUFFIX,t-stekovka.ru
 DOMAIN-SUFFIX,t-tech.dev
@@ -21683,6 +21686,7 @@ DOMAIN-SUFFIX,taylorandfrancis.com
 DOMAIN-SUFFIX,taylorfrancis.com
 DOMAIN-SUFFIX,tb-esim.ru
 DOMAIN-SUFFIX,tb.pro
+DOMAIN-SUFFIX,tb.ru
 DOMAIN-SUFFIX,tbank-online.com
 DOMAIN-SUFFIX,tbank.ru
 DOMAIN-SUFFIX,tbcollege.org
