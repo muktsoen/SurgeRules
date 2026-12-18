@@ -1,9 +1,8 @@
 # Apple 分流规则（上游每日自动同步）
-# 上游来源：QuixoticHeart(apple-cn) 170 + QuixoticHeart(apple) 1435
-# 更新时间：2026-12-18 07:21:05（北京时间）
-# 规则总数：1602（上游去重后 1602，自定义 0）
+# 上游来源：QuixoticHeart(apple-cn) 169 + QuixoticHeart(apple) 1435
+# 更新时间：2026-12-19 07:20:05（北京时间）
+# 规则总数：1601（上游去重后 1601，自定义 0）
 
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,api.smoot.apple.cn
 DOMAIN,appleintelligencefeedback.care.apple.com
 DOMAIN-SUFFIX,a1.mzstatic.com
