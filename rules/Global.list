@@ -1,6 +1,6 @@
 # Global 分流规则（上游 QuixoticHeart/rule-set 的 gfw.list + proxy.list，每日自动同步）
-# 更新时间：2026-12-19 07:13:04（北京时间）
-# 上游并集：26994 条；去掉已被前置列表覆盖：3570 条；自定义：0 条；最终：23424 条
+# 更新时间：2026-12-20 06:37:07（北京时间）
+# 上游并集：26995 条；去掉已被前置列表覆盖：3570 条；自定义：0 条；最终：23425 条
 
 DOMAIN,1password.drift.click
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
@@ -10921,6 +10921,7 @@ DOMAIN-SUFFIX,itisatrap.org
 DOMAIN-SUFFIX,itmedia.co.jp
 DOMAIN-SUFFIX,itnel.com
 DOMAIN-SUFFIX,itripto.com
+DOMAIN-SUFFIX,itsacg.com
 DOMAIN-SUFFIX,itsbetterwhenyouwinit.com
 DOMAIN-SUFFIX,itsfuck.com
 DOMAIN-SUFFIX,itshidden.com
