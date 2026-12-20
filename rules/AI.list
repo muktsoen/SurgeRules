@@ -1,7 +1,7 @@
 # AI 分流规则（上游每日自动同步）
-# 上游来源：QuixoticHeart 281 + ddgksf2013 78 + skk.moe 60 + blackmatrix7(Facebook) 570 + VPSDance 363
-# 更新时间：2026-12-20 06:51:09（北京时间）
-# 规则总数：1048（上游去重后 1044，自定义 4）
+# 上游来源：QuixoticHeart 289 + ddgksf2013 78 + skk.moe 60 + blackmatrix7(Facebook) 570 + VPSDance 363
+# 更新时间：2026-12-21 07:10:45（北京时间）
+# 规则总数：1050（上游去重后 1046，自定义 4）
 
 DOMAIN,ai.google.dev
 DOMAIN,aicode.clients.google.com
@@ -80,6 +80,7 @@ DOMAIN-SUFFIX,arena.ai
 DOMAIN-SUFFIX,artificialanalysis.ai
 DOMAIN-SUFFIX,auth0.com
 DOMAIN-SUFFIX,bard.google.com
+DOMAIN-SUFFIX,bolt.new
 DOMAIN-SUFFIX,byteoversea.com
 DOMAIN-SUFFIX,cerebras.ai
 DOMAIN-SUFFIX,chat.com
@@ -191,6 +192,9 @@ DOMAIN-SUFFIX,livekit.cloud
 DOMAIN-SUFFIX,liveperson.net
 DOMAIN-SUFFIX,llama.com
 DOMAIN-SUFFIX,lmstudio.ai
+DOMAIN-SUFFIX,lovable.app
+DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,lovableproject.com
 DOMAIN-SUFFIX,lovart.ai
 DOMAIN-SUFFIX,lpsnmedia.net
 DOMAIN-SUFFIX,magnific.com
@@ -248,6 +252,8 @@ DOMAIN-SUFFIX,sider.ai
 DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,spicywriter.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,suno.com
 DOMAIN-SUFFIX,syntx.ai
 DOMAIN-SUFFIX,tabbit.ai
 DOMAIN-SUFFIX,talkai.info
@@ -257,6 +263,8 @@ DOMAIN-SUFFIX,trae.ai
 DOMAIN-SUFFIX,tripo3d.ai
 DOMAIN-SUFFIX,typesafe.ai
 DOMAIN-SUFFIX,undetectable.ai
+DOMAIN-SUFFIX,v0.app
+DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,windsurf.build
 DOMAIN-SUFFIX,windsurf.com
@@ -947,7 +955,6 @@ PROCESS-NAME,Augment
 PROCESS-NAME,Augment.exe
 PROCESS-NAME,augment
 DOMAIN-SUFFIX,bfl.ai
-DOMAIN-SUFFIX,bolt.new
 DOMAIN-SUFFIX,abtestvm-sg.bytedance.com
 DOMAIN-SUFFIX,bytegate-sg.byteintlapi.com
 DOMAIN-SUFFIX,lf3-static.bytednsdoc.com
@@ -988,7 +995,6 @@ DOMAIN-SUFFIX,kilo.ai
 DOMAIN-SUFFIX,kilo.codes
 DOMAIN-SUFFIX,leonardo.ai
 DOMAIN-SUFFIX,lmarena.ai
-DOMAIN-SUFFIX,lovable.dev
 DOMAIN-SUFFIX,lumalabs.ai
 DOMAIN,ai.developer.meta.com
 DOMAIN,developer.meta.com
@@ -1032,15 +1038,11 @@ DOMAIN-SUFFIX,ampworkers.com
 DOMAIN-SUFFIX,cody.dev
 DOMAIN-SUFFIX,sourcegraph.com
 DOMAIN-SUFFIX,stability.ai
-DOMAIN-SUFFIX,suno.ai
-DOMAIN-SUFFIX,suno.com
 DOMAIN-SUFFIX,synthesia.io
 DOMAIN-SUFFIX,tabnine.com
 DOMAIN-SUFFIX,together.ai
 DOMAIN-SUFFIX,together.xyz
 DOMAIN-SUFFIX,udio.com
-DOMAIN-SUFFIX,v0.app
-DOMAIN-SUFFIX,v0.dev
 PROCESS-NAME,Windsurf
 PROCESS-NAME,Windsurf.exe
 PROCESS-NAME,windsurf
