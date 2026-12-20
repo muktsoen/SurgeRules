@@ -1,6 +1,6 @@
 # Global 分流规则（上游 QuixoticHeart/rule-set 的 gfw.list + proxy.list，每日自动同步）
-# 更新时间：2026-12-20 06:37:07（北京时间）
-# 上游并集：26995 条；去掉已被前置列表覆盖：3570 条；自定义：0 条；最终：23425 条
+# 更新时间：2026-12-21 06:55:11（北京时间）
+# 上游并集：27007 条；去掉已被前置列表覆盖：3574 条；自定义：0 条；最终：23433 条
 
 DOMAIN,1password.drift.click
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
@@ -8807,6 +8807,8 @@ DOMAIN-SUFFIX,gopetition.com
 DOMAIN-SUFFIX,gopivotal.com
 DOMAIN-SUFFIX,gopivotal.net
 DOMAIN-SUFFIX,goporngate.com
+DOMAIN-SUFFIX,goq.co.jp
+DOMAIN-SUFFIX,goqsystem.com
 DOMAIN-SUFFIX,goragay.com
 DOMAIN-SUFFIX,gordonmoore.com
 DOMAIN-SUFFIX,goreforum.com
@@ -12212,6 +12214,8 @@ DOMAIN-SUFFIX,lordofultima.com
 DOMAIN-SUFFIX,lostbetsgames.com
 DOMAIN-SUFFIX,lotcrap.com
 DOMAIN-SUFFIX,louisvuitton.com
+DOMAIN-SUFFIX,lovable.app
+DOMAIN-SUFFIX,lovableproject.com
 DOMAIN-SUFFIX,love-sextoys.co.uk
 DOMAIN-SUFFIX,love4porn.com
 DOMAIN-SUFFIX,love6.tv
@@ -17847,6 +17851,7 @@ DOMAIN-SUFFIX,sgspt.buzz
 DOMAIN-SUFFIX,sh-xuxingda.com
 DOMAIN-SUFFIX,sh83.xyz
 DOMAIN-SUFFIX,shadbase.com
+DOMAIN-SUFFIX,shadcn.com
 DOMAIN-SUFFIX,shadeyouvpn.com
 DOMAIN-SUFFIX,shadowcomplex.com
 DOMAIN-SUFFIX,shadowlaunch.com
@@ -20182,6 +20187,7 @@ DOMAIN-SUFFIX,turbobit.net
 DOMAIN-SUFFIX,turbogvideos.com
 DOMAIN-SUFFIX,turbohide.com
 DOMAIN-SUFFIX,turbopages.org
+DOMAIN-SUFFIX,turborepo.dev
 DOMAIN-SUFFIX,turborepo.org
 DOMAIN-SUFFIX,turbotax.com
 DOMAIN-SUFFIX,turkeyblocks.org
@@ -20620,6 +20626,7 @@ DOMAIN-SUFFIX,v-av.com
 DOMAIN-SUFFIX,v.gd
 DOMAIN-SUFFIX,v.ps
 DOMAIN-SUFFIX,v.recipes
+DOMAIN-SUFFIX,v0.com
 DOMAIN-SUFFIX,v2.help
 DOMAIN-SUFFIX,v2.hysteria.network
 DOMAIN-SUFFIX,v2ex.co
@@ -20787,6 +20794,7 @@ DOMAIN-SUFFIX,vepornhd.club
 DOMAIN-SUFFIX,veporno.net
 DOMAIN-SUFFIX,vercel-dns.com
 DOMAIN-SUFFIX,vercel-status.com
+DOMAIN-SUFFIX,vercel-storage.com
 DOMAIN-SUFFIX,vercel.app
 DOMAIN-SUFFIX,vercel.blog
 DOMAIN-SUFFIX,vercel.com
