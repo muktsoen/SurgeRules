@@ -1,7 +1,7 @@
 # AI 分流规则（上游每日自动同步）
-# 上游来源：QuixoticHeart 289 + ddgksf2013 78 + skk.moe 60 + blackmatrix7(Facebook) 570 + VPSDance 363
-# 更新时间：2026-12-21 07:10:45（北京时间）
-# 规则总数：1050（上游去重后 1046，自定义 4）
+# 上游来源：QuixoticHeart 290 + ddgksf2013 78 + skk.moe 60 + blackmatrix7(Facebook) 570 + VPSDance 433
+# 更新时间：2026-12-22 09:59:48（北京时间）
+# 规则总数：1102（上游去重后 1098，自定义 4）
 
 DOMAIN,ai.google.dev
 DOMAIN,aicode.clients.google.com
@@ -184,6 +184,7 @@ DOMAIN-SUFFIX,jules.google
 DOMAIN-SUFFIX,jules.google.com
 DOMAIN-SUFFIX,kimi.ai
 DOMAIN-SUFFIX,kiro.dev
+DOMAIN-SUFFIX,kling.ai
 DOMAIN-SUFFIX,labs.google
 DOMAIN-SUFFIX,labs.google.com
 DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
@@ -907,8 +908,11 @@ IP-CIDR,54.173.34.141/32,no-resolve
 IP-CIDR,54.235.23.242/32,no-resolve
 IP-CIDR,54.93.124.31/32,no-resolve
 IP-ASN,32934,no-resolve
+DOMAIN-SUFFIX,302.ai
 DOMAIN-SUFFIX,firefly.adobe.com
 DOMAIN-SUFFIX,firefly.adobe.io
+DOMAIN,api.inferera.com
+DOMAIN-SUFFIX,aihubmix.com
 DOMAIN,aws-language-servers.us-east-1.amazonaws.com
 DOMAIN,aws-toolkit-language-servers.amazonaws.com
 DOMAIN,client-telemetry.us-east-1.amazonaws.com
@@ -938,7 +942,6 @@ IP-CIDR,160.79.104.0/21,no-resolve
 IP-CIDR6,2607:6bc0::/32,no-resolve
 IP-ASN,399358,no-resolve
 DOMAIN,anthropic.auth0.com
-DOMAIN,browser-intake-us5-datadoghq.com
 DOMAIN,cdn.growthbook.io
 DOMAIN,storage.googleapis.com
 DOMAIN-SUFFIX,interface.feedback
@@ -967,14 +970,33 @@ DOMAIN-SUFFIX,civitai.com
 DOMAIN,api.cloudflare.com
 DOMAIN-SUFFIX,ai.cloudflare.com
 DOMAIN-SUFFIX,continue.dev
-DOMAIN-SUFFIX,challenges.cloudflare.com
-DOMAIN-SUFFIX,observeit.net
-IP-ASN,14061,no-resolve
+DOMAIN,copilot-reports.github.com
+DOMAIN,production-copilot-host-austriaeast.webpubsub.azure.com
+DOMAIN,production-copilot-host-centralus-02.webpubsub.azure.com
+DOMAIN,production-copilot-host-centralus.webpubsub.azure.com
+DOMAIN,production-copilot-host-eastasia.webpubsub.azure.com
+DOMAIN,production-copilot-host-westus3.webpubsub.azure.com
+DOMAIN,production-copilot-host.webpubsub.azure.com
+DOMAIN,bing-shopping.microsoft-falcon.io
+DOMAIN,challenges.cloudflare.com
+DOMAIN,default.exp-tas.com
+DOMAIN,edgeservices.bing.com
+DOMAIN,origin-tracker.githubusercontent.com
 PROCESS-NAME,Cursor
 PROCESS-NAME,Cursor.exe
 PROCESS-NAME,cursor
 DOMAIN-SUFFIX,deepinfra.com
 DOMAIN-SUFFIX,descript.com
+DOMAIN-SUFFIX,dreamina.capcut.com
+DOMAIN,commerce-api-sg.capcut.com
+DOMAIN,edit-api-sg.capcut.com
+DOMAIN,frontier-sg.capcut.com
+DOMAIN,p16-dreamina-sign-sg.ibyteimg.com
+DOMAIN,p16-seeyou-sg.ibyteimg.com
+DOMAIN,p19-dreamina-sign-sg.ibyteimg.com
+DOMAIN,sf16-web-login-neutral.capcutstatic.com
+DOMAIN,sf16-web-tos-buz.capcutstatic.com
+DOMAIN,v16-cc.capcut.com
 DOMAIN-SUFFIX,eigent.ai
 DOMAIN-SUFFIX,factory.ai
 DOMAIN-SUFFIX,fireworks.ai
@@ -986,15 +1008,22 @@ PROCESS-NAME,Antigravity.exe
 PROCESS-NAME,antigravity
 DOMAIN,cloudcode-pa.googleapis.com
 DOMAIN-SUFFIX,grammarly.com
+DOMAIN-SUFFIX,hailuoai.video
 DOMAIN-SUFFIX,hermes-agent.nousresearch.com
 DOMAIN-SUFFIX,heygen.com
+DOMAIN,images.higgs.ai
+DOMAIN-SUFFIX,higgsfield.ai
 DOMAIN-SUFFIX,ideogram.ai
 DOMAIN-SUFFIX,inflection.ai
 DOMAIN-SUFFIX,pi.ai
+DOMAIN-SUFFIX,invideo.io
 DOMAIN-SUFFIX,kilo.ai
 DOMAIN-SUFFIX,kilo.codes
+DOMAIN-SUFFIX,krea.ai
 DOMAIN-SUFFIX,leonardo.ai
 DOMAIN-SUFFIX,lmarena.ai
+DOMAIN-SUFFIX,ltx.io
+DOMAIN-SUFFIX,ltx.studio
 DOMAIN-SUFFIX,lumalabs.ai
 DOMAIN,ai.developer.meta.com
 DOMAIN,developer.meta.com
@@ -1002,6 +1031,12 @@ DOMAIN,llama.developer.meta.com
 DOMAIN-SUFFIX,atmeta.com
 DOMAIN-SUFFIX,llamameta.net
 DOMAIN-SUFFIX,novita.ai
+DOMAIN,build.nvidia.com
+DOMAIN,integrate.api.nvidia.com
+DOMAIN,static-oiioii-sg.hogiai.cn
+DOMAIN-SUFFIX,oiioii.ai
+DOMAIN-SUFFIX,oiioii.art
+DOMAIN-SUFFIX,oiioii.tv
 DOMAIN-SUFFIX,chatgpt.livekit.cloud
 DOMAIN-SUFFIX,openaicom.imgix.net
 DOMAIN-KEYWORD,chatgpt-async-webps-prod
@@ -1016,13 +1051,22 @@ IP-CIDR,24.199.123.28/32,no-resolve
 IP-CIDR,64.23.132.171/32,no-resolve
 IP-CIDR6,2604:f20::/32,no-resolve
 IP-ASN,401518,no-resolve
+DOMAIN,cdn.workos.com
+DOMAIN,client-api.arkoselabs.com
+DOMAIN,forwarder.workos.com
+DOMAIN,frontend-apps-multi-region.workos.com
+DOMAIN,images.workoscdn.com
 DOMAIN,openai-api.arkoselabs.com
-DOMAIN-SUFFIX,api.statsig.com
+DOMAIN,setup.workos.com
+DOMAIN,workos.imgix.net
+DOMAIN,js.stripe.com
+DOMAIN,rum.browser-intake-datadoghq.com
 DOMAIN-SUFFIX,host.livekit.cloud
 DOMAIN-SUFFIX,turn.livekit.cloud
 DOMAIN-SUFFIX,otter.ai
 DOMAIN-SUFFIX,phind.com
 DOMAIN-SUFFIX,pika.art
+DOMAIN-SUFFIX,pixverse.ai
 DOMAIN-SUFFIX,recraft.ai
 DOMAIN-SUFFIX,replicate.com
 DOMAIN-SUFFIX,replicate.delivery
@@ -1033,6 +1077,7 @@ DOMAIN-SUFFIX,replit.com
 DOMAIN-SUFFIX,replit.dev
 DOMAIN-SUFFIX,runway.com
 DOMAIN-SUFFIX,runwayml.com
+DOMAIN-SUFFIX,skyreels.ai
 DOMAIN-SUFFIX,ampcode.com
 DOMAIN-SUFFIX,ampworkers.com
 DOMAIN-SUFFIX,cody.dev
@@ -1040,9 +1085,16 @@ DOMAIN-SUFFIX,sourcegraph.com
 DOMAIN-SUFFIX,stability.ai
 DOMAIN-SUFFIX,synthesia.io
 DOMAIN-SUFFIX,tabnine.com
+DOMAIN-SUFFIX,tapnow.plus
 DOMAIN-SUFFIX,together.ai
 DOMAIN-SUFFIX,together.xyz
 DOMAIN-SUFFIX,udio.com
+DOMAIN,ai-gateway.vercel.sh
+DOMAIN-SUFFIX,vidu.com
+DOMAIN-SUFFIX,vidu.studio
+DOMAIN-SUFFIX,voyageai.com
+DOMAIN,cdn.wanxai.com
+DOMAIN-SUFFIX,wan.video
 PROCESS-NAME,Windsurf
 PROCESS-NAME,Windsurf.exe
 PROCESS-NAME,windsurf
