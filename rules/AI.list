@@ -1,7 +1,7 @@
 # AI 分流规则（上游每日自动同步）
 # 上游来源：QuixoticHeart 290 + ddgksf2013 78 + skk.moe 60 + blackmatrix7(Facebook) 570 + VPSDance 433
 # 更新时间：2026-12-22 09:59:48（北京时间）
-# 规则总数：1102（上游去重后 1098，自定义 4）
+# 规则总数：1109（上游去重后 1098，自定义 11）
 
 DOMAIN,ai.google.dev
 DOMAIN,aicode.clients.google.com
@@ -1107,3 +1107,12 @@ DOMAIN,hatch.metaaivm.com
 DOMAIN-SUFFIX,muse.ai,proxy
 DOMAIN-SUFFIX,museai.com,proxy
 DOMAIN-SUFFIX,ecto1.ai,proxy
+
+# Apple Intelligence
+DOMAIN,apple-relay.apple.com
+DOMAIN,apple-relay.cloudflare.com
+DOMAIN,apple-relay.fastly-edge.com
+DOMAIN,cp4.cloudflare.com
+DOMAIN-SUFFIX,issuer.apple.com
+DOMAIN,guzzoni.apple.com
+DOMAIN-SUFFIX,smoot.apple.com
