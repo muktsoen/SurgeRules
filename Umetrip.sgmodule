@@ -15,4 +15,4 @@ Umetrip = type=http-response, pattern=(?i)^https?:\/\/(bkclient|umerp|home|umeho
 ^https?:\/\/oss\.umetrip\.com\/fs\/advert\/polite reject-dict
 
 [MITM]
-hostname = %APPEND% umerp.umetrip.com, umerp.umetrip.com.cn, home.umetrip.com, bkclient.umetrip.com.cn, discardrp.umetrip.com, startup.umetrip.com, oss.umetrip.com, umehome.umetrip.com, sns.umetrip.com, appmsg.umetrip.com
+hostname = umerp.umetrip.com, umerp.umetrip.com.cn, home.umetrip.com, bkclient.umetrip.com.cn, discardrp.umetrip.com, startup.umetrip.com, oss.umetrip.com, umehome.umetrip.com, sns.umetrip.com, appmsg.umetrip.com
