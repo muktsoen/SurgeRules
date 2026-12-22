@@ -1,6 +1,6 @@
 # Global 分流规则（上游 QuixoticHeart/rule-set 的 gfw.list + proxy.list，每日自动同步）
-# 更新时间：2026-12-22 09:54:51（北京时间）
-# 上游并集：27035 条；去掉已被前置列表覆盖：3576 条；自定义：0 条；最终：23459 条
+# 更新时间：2026-12-23 07:59:38（北京时间）
+# 上游并集：27036 条；去掉已被前置列表覆盖：3577 条；自定义：0 条；最终：23459 条
 
 DOMAIN,1password.drift.click
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
@@ -11680,7 +11680,6 @@ DOMAIN-SUFFIX,kknews.cc
 DOMAIN-SUFFIX,kktix.com
 DOMAIN-SUFFIX,kktv.com.tw
 DOMAIN-SUFFIX,kktv.me
-DOMAIN-SUFFIX,kling.ai
 DOMAIN-SUFFIX,kmdhyy.com
 DOMAIN-SUFFIX,kmeleonbrowser.org
 DOMAIN-SUFFIX,kmff17.com
@@ -21334,6 +21333,7 @@ DOMAIN-SUFFIX,vodafoneziggo.nl
 DOMAIN-SUFFIX,voicettank.org
 DOMAIN-SUFFIX,vokevr.com
 DOMAIN-SUFFIX,vol.moe
+DOMAIN-SUFFIX,volna.top
 DOMAIN-SUFFIX,volvo-truck.nl
 DOMAIN-SUFFIX,volvo.ca
 DOMAIN-SUFFIX,volvo.com
