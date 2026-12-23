@@ -914,6 +914,93 @@ function __parseSurgeArgs() {
     return false;
   }
 
+  function filterStartInit(payload) {
+    var body = payload && payload.rspBody;
+    if (!body || typeof body !== "object") return false;
+    var changed = false;
+
+    var topClearKeys = [
+      "startImgurl",
+      "actionUrl",
+      "marketId",
+      "videoUrl",
+      "videoMarketId"
+    ];
+    for (var i = 0; i < topClearKeys.length; i += 1) {
+      var key = topClearKeys[i];
+      if (Object.prototype.hasOwnProperty.call(body, key) && body[key] !== "") {
+        body[key] = "";
+        changed = true;
+      }
+    }
+
+    if (
+      Object.prototype.hasOwnProperty.call(body, "sdkAdWaitTime") &&
+      Number(body.sdkAdWaitTime) !== 0
+    ) {
+      body.sdkAdWaitTime = 0;
+      changed = true;
+    }
+
+    var info = body.startImgInfo;
+    if (info && typeof info === "object") {
+      var infoClearKeys = [
+        "startImgurl",
+        "actionUrl",
+        "marketId",
+        "videoUrl",
+        "videoActionUrl",
+        "videoJumpText",
+        "videoMarketId",
+        "markTittle",
+        "jumpText"
+      ];
+      for (var j = 0; j < infoClearKeys.length; j += 1) {
+        var infoKey = infoClearKeys[j];
+        if (Object.prototype.hasOwnProperty.call(info, infoKey) && info[infoKey] !== "") {
+          info[infoKey] = "";
+          changed = true;
+        }
+      }
+      if (String(info.showSeconds || "") !== "0") {
+        info.showSeconds = "0";
+        changed = true;
+      }
+
+      var elementMap = info.elementMap;
+      if (elementMap && typeof elementMap === "object") {
+        var mapClearKeys = [
+          "mobileImage",
+          "ipadImage",
+          "vLinkUrl",
+          "imgId",
+          "activityName",
+          "vSubject",
+          "activityJumpText"
+        ];
+        for (var k = 0; k < mapClearKeys.length; k += 1) {
+          var mapKey = mapClearKeys[k];
+          if (
+            Object.prototype.hasOwnProperty.call(elementMap, mapKey) &&
+            elementMap[mapKey] !== ""
+          ) {
+            elementMap[mapKey] = "";
+            changed = true;
+          }
+        }
+        if (
+          Object.prototype.hasOwnProperty.call(elementMap, "showType") &&
+          String(elementMap.showType) !== "0"
+        ) {
+          elementMap.showType = "0";
+          changed = true;
+        }
+      }
+    }
+
+    return changed;
+  }
+
   function filterAggregationData(payload) {
     var body = payload && payload.rspBody;
     if (!body) return false;
@@ -1040,7 +1127,9 @@ function __parseSurgeArgs() {
     var payload = decryptJson(responseBody, AES_KEY, AES_IV);
     var changed = false;
 
-    if (/\/DN\/homePage\/getTopAreaList(?:\?|$)/.test(url)) {
+    if (/\/DN\/init\/startInit(?:\?|$)/.test(url)) {
+      changed = filterStartInit(payload);
+    } else if (/\/DN\/homePage\/getTopAreaList(?:\?|$)/.test(url)) {
       changed = filterHomePage(payload);
     } else if (/\/DN\/myPageNew\/getMyPageNew(?:\?|$)/.test(url)) {
       changed = filterMyPage(payload);
