@@ -275,7 +275,6 @@ function __parseSurgeArgs() {
     !enabled("HideTopAge") &&
     !enabled("HideTopPhone") &&
     !enabled("HideTopNearby") &&
-    !enabled("HideTopAI") &&
     !enabled("HideTopEnterprise") &&
     !enabled("BottomClean")
   ) {
@@ -650,6 +649,7 @@ function __parseSurgeArgs() {
     if (!config || !Array.isArray(config.navigationList)) return false;
     var changed = false;
     var nextList = [];
+    var bubbleTextKeys = ["bubble", "bubbleText1", "bubbleText2", "bubbleText3", "bubbleText4", "bubbleText5"];
     config.navigationList.forEach(function (tab) {
       if (String(tab && tab.iconType) === "7") {
         changed = true;
@@ -662,6 +662,19 @@ function __parseSurgeArgs() {
       ) {
         tab.lingxiFlag = "0";
         changed = true;
+      }
+      if (tab && String(tab.bubbleShow) === "1") {
+        tab.bubbleShow = "0";
+        changed = true;
+      }
+      if (tab) {
+        for (var i = 0; i < bubbleTextKeys.length; i += 1) {
+          var key = bubbleTextKeys[i];
+          if (Object.prototype.hasOwnProperty.call(tab, key) && tab[key] !== "" && tab[key] !== null) {
+            tab[key] = "";
+            changed = true;
+          }
+        }
       }
       nextList.push(tab);
     });
@@ -953,7 +966,8 @@ function __parseSurgeArgs() {
         "videoJumpText",
         "videoMarketId",
         "markTittle",
-        "jumpText"
+        "jumpText",
+        "fullScreenJumpText"
       ];
       for (var j = 0; j < infoClearKeys.length; j += 1) {
         var infoKey = infoClearKeys[j];
@@ -961,6 +975,10 @@ function __parseSurgeArgs() {
           info[infoKey] = "";
           changed = true;
         }
+      }
+      if (Object.prototype.hasOwnProperty.call(info, "isOrFrequency") && String(info.isOrFrequency) !== "0") {
+        info.isOrFrequency = "0";
+        changed = true;
       }
       if (String(info.showSeconds || "") !== "0") {
         info.showSeconds = "0";
@@ -1006,14 +1024,27 @@ function __parseSurgeArgs() {
     if (!body) return false;
     var changed = false;
 
-    if (Object.prototype.hasOwnProperty.call(body, "topPullSecond")) {
-      delete body.topPullSecond;
-      changed = true;
-    }
-
-    if (Object.prototype.hasOwnProperty.call(body, "notSufficientFundsAdver")) {
-      delete body.notSufficientFundsAdver;
-      changed = true;
+    var deleteKeys = [
+      "topPullSecond",
+      "notSufficientFundsAdver",
+      "suspensionAdver",
+      "iopBirthdayPopup",
+      "iopBridalGiftPopup",
+      "cardPopup",
+      "cardReminderPopup",
+      "esimPopup",
+      "lingxiEpiphany",
+      "maskedInfoDbList",
+      "drawerOpens",
+      "englishPop",
+      "uighurDrop"
+    ];
+    for (var i = 0; i < deleteKeys.length; i += 1) {
+      var key = deleteKeys[i];
+      if (Object.prototype.hasOwnProperty.call(body, key)) {
+        delete body[key];
+        changed = true;
+      }
     }
 
     if (Array.isArray(body.popUpList)) {
@@ -1022,11 +1053,6 @@ function __parseSurgeArgs() {
         return String(item && item.isAdvert) !== "1";
       });
       if (body.popUpList.length !== popupCount) changed = true;
-    }
-
-    if (Object.prototype.hasOwnProperty.call(body, "suspensionAdver")) {
-      delete body.suspensionAdver;
-      changed = true;
     }
 
     var provinceConfig = body.provinceCodeChanage;
