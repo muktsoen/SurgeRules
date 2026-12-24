@@ -1,6 +1,6 @@
 # AI 分流规则（上游每日自动同步）
-# 上游来源：QuixoticHeart 290 + ddgksf2013 78 + skk.moe 60 + blackmatrix7(Facebook) 570 + VPSDance 517
-# 更新时间：2026-12-23 08:13:28（北京时间）
+# 上游来源：QuixoticHeart 290 + ddgksf2013 78 + skk.moe 61 + blackmatrix7(Facebook) 570 + VPSDance 517
+# 更新时间：2026-12-24 08:00:21（北京时间）
 # 规则总数：1196（上游去重后 1182，自定义 14）
 
 DOMAIN,ai.google.dev
