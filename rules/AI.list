@@ -1,15 +1,19 @@
 # AI 分流规则（上游每日自动同步）
-# 上游来源：QuixoticHeart 290 + ddgksf2013 78 + skk.moe 61 + blackmatrix7(Facebook) 570 + VPSDance 517
-# 更新时间：2026-12-25 07:58:54（北京时间）
-# 规则总数：1196（上游去重后 1182，自定义 14）
+# 上游来源：QuixoticHeart 293 + ddgksf2013 78 + skk.moe 61 + blackmatrix7(Facebook) 570 + VPSDance 520
+# 更新时间：2026-12-26 07:45:54（北京时间）
+# 规则总数：1200（上游去重后 1186，自定义 14）
 
-DOMAIN,ai.google.dev
 DOMAIN,aicode.clients.google.com
 DOMAIN,aicode.clients6.google.com
+DOMAIN,aicode.googleapis.com
+DOMAIN,aida.googleapis.com
+DOMAIN,aisandbox-pa.googleapis.com
 DOMAIN,alkalicore-pa.clients.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,alkalimakersuite-pa.clients.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
+DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.com.cdn.cloudflare.net
 DOMAIN,antigravity-pa.googleapis.com
@@ -36,6 +40,7 @@ DOMAIN,geminiweb-pa.clients6.google.com
 DOMAIN,graph.facebook.com
 DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,imagine.meta.com
+DOMAIN,labstailwind.pa.googleapis.com
 DOMAIN,notebooklm-pa.googleapis.com
 DOMAIN,notebooklm.googleapis.com
 DOMAIN,o1158394.ingest.us.sentry.io
@@ -52,6 +57,7 @@ DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
 DOMAIN,pplx-res.cloudinary.com
 DOMAIN,production-copilot-host-westus.webpubsub.azure.com
 DOMAIN,production-openaicom-storage.azureedge.net
+DOMAIN,robinfrontend-pa.googleapis.com
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,sydney.bing.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
@@ -60,12 +66,11 @@ DOMAIN,www.bing.com
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai.azure.com
 DOMAIN-SUFFIX,ai.com
+DOMAIN-SUFFIX,ai.dev
+DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,ai.studio
-DOMAIN-SUFFIX,aicode.googleapis.com
-DOMAIN-SUFFIX,aida.googleapis.com
 DOMAIN-SUFFIX,aidemos.meta.com
-DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
 DOMAIN-SUFFIX,aistudio.google.com
 DOMAIN-SUFFIX,ant.dev
 DOMAIN-SUFFIX,anthropic.com
@@ -187,7 +192,6 @@ DOMAIN-SUFFIX,kiro.dev
 DOMAIN-SUFFIX,kling.ai
 DOMAIN-SUFFIX,labs.google
 DOMAIN-SUFFIX,labs.google.com
-DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
 DOMAIN-SUFFIX,langchain.com
 DOMAIN-SUFFIX,livekit.cloud
 DOMAIN-SUFFIX,liveperson.net
@@ -247,7 +251,6 @@ DOMAIN-SUFFIX,qoder.com
 DOMAIN-SUFFIX,qwen.ai
 DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qwenlm.ai
-DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
 DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sider.ai
 DOMAIN-SUFFIX,sora.com
@@ -297,6 +300,7 @@ DOMAIN-SUFFIX,wp.com
 DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,stripe.com
 DOMAIN,cdn.usefathom.com
+DOMAIN,ai.google.dev
 DOMAIN,makersuite.google.com
 DOMAIN-SUFFIX,apis.google.com
 DOMAIN-SUFFIX,clients6.google.com
@@ -330,14 +334,10 @@ DOMAIN,api.jetbrains.ai
 DOMAIN,jules.google.com
 DOMAIN,antigravity.google
 DOMAIN,server.codeium.com
-DOMAIN,aida.googleapis.com
-DOMAIN,aicode.googleapis.com
 DOMAIN,antigravity-unleash.goog
 DOMAIN,gateway.ai.cloudflare.com
-DOMAIN,aisandbox-pa.googleapis.com
 DOMAIN,bridge.claudeusercontent.com
 DOMAIN,server.self-serve.windsurf.com
-DOMAIN,robinfrontend-pa.googleapis.com
 URL-REGEX,https://www\.google\.com/.*continue=https://gemini\.google\.com.+
 DOMAIN-SUFFIX,aboutfacebook.com
 DOMAIN-SUFFIX,accessfacebookfromschool.com
@@ -1030,11 +1030,15 @@ DOMAIN-SUFFIX,flova.ai
 DOMAIN-SUFFIX,gamma.app
 DOMAIN-SUFFIX,genspark.ai
 DOMAIN,aisandbox-pa-webchannel.clients6.google.com
-DOMAIN-SUFFIX,ai.google.dev
 PROCESS-NAME,Antigravity
 PROCESS-NAME,Antigravity.exe
 PROCESS-NAME,antigravity
 DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN-SUFFIX,aicode.googleapis.com
+DOMAIN-SUFFIX,aida.googleapis.com
+DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
+DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
+DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
 DOMAIN,labs.google
 DOMAIN-SUFFIX,flowmusic.app
 DOMAIN-SUFFIX,producer.ai
