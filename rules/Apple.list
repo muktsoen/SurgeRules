@@ -1,6 +1,6 @@
 # Apple 分流规则（上游每日自动同步）
 # 上游来源：QuixoticHeart(apple-cn) 169 + QuixoticHeart(apple) 1435
-# 更新时间：2026-12-25 07:54:13（北京时间）
+# 更新时间：2026-12-26 07:41:51（北京时间）
 # 规则总数：1601（上游去重后 1601，自定义 0）
 
 DOMAIN,api.smoot.apple.cn
