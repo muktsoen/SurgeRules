@@ -1,7 +1,7 @@
 # AI 分流规则（上游每日自动同步）
-# 上游来源：QuixoticHeart 293 + ddgksf2013 78 + skk.moe 61 + blackmatrix7(Facebook) 570 + VPSDance 520
-# 更新时间：2026-12-26 07:45:54（北京时间）
-# 规则总数：1200（上游去重后 1186，自定义 14）
+# 上游来源：QuixoticHeart 293 + ddgksf2013 78 + skk.moe 61 + blackmatrix7(Facebook) 570 + VPSDance 521
+# 更新时间：2026-12-27 07:27:00（北京时间）
+# 规则总数：1198（上游去重后 1184，自定义 14）
 
 DOMAIN,aicode.clients.google.com
 DOMAIN,aicode.clients6.google.com
@@ -1034,12 +1034,10 @@ PROCESS-NAME,Antigravity
 PROCESS-NAME,Antigravity.exe
 PROCESS-NAME,antigravity
 DOMAIN,cloudcode-pa.googleapis.com
-DOMAIN-SUFFIX,aicode.googleapis.com
-DOMAIN-SUFFIX,aida.googleapis.com
-DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
-DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
-DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
+DOMAIN,geller-pa.googleapis.com
+DOMAIN,proactivebackend-pa.googleapis.com
 DOMAIN,labs.google
+DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
 DOMAIN-SUFFIX,flowmusic.app
 DOMAIN-SUFFIX,producer.ai
 DOMAIN-SUFFIX,riffusion.com
