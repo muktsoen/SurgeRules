@@ -1,5 +1,5 @@
 # Emby 分流规则（上游 blackmatrix7/ios_rule_script，每日自动同步）
-# 更新时间：2026-12-26 07:47:22（北京时间）
+# 更新时间：2026-12-27 07:28:28（北京时间）
 # 规则总数：29（上游 16，自定义 13）
 
 <?xml version="1.0" encoding="utf-8"?>
@@ -13,7 +13,7 @@
 <h1>Error 503 Backend.max_conn reached</h1>
 <p>Backend.max_conn reached</p>
 <h3>Error 54113</h3>
-<p>Details: cache-bur-kbur8200110-BUR 1798242442 2147130384</p>
+<p>Details: cache-bur-kbur8200110-BUR 1798327708 3166881241</p>
 <hr>
 <p>Varnish cache server</p>
 </body>
