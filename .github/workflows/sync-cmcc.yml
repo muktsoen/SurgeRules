@@ -1,0 +1,44 @@
+name: Sync CMCC Module & Scripts
+
+on:
+  schedule:
+    # 每天 UTC 19:00（北京时间次日 03:00）运行一次
+    - cron: "0 19 * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/scripts/sync-cmcc.py"
+      - ".github/workflows/sync-cmcc.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch upstream and mirror safely (with 404/delete protection)
+        run: python3 .github/scripts/sync-cmcc.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          xargs -r git add -- < /tmp/cmcc_files.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: 自动同步上游 cmcc 模块与脚本"
+            for i in 1 2 3 4 5; do
+              git push && exit 0
+              echo "Push conflict, rebasing and retrying ($i/5)..."
+              sleep $(( RANDOM % 10 + 2 ))
+              git pull --rebase origin main
+            done
+            git push
+          else
+            echo "No changes detected; skipping commit."
+          fi

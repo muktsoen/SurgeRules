@@ -1,38 +1,19 @@
-name: Sync ChinaMobile rules
+name: Sync ChinaMobile rules (DEPRECATED)
 
+# 已停用：2026-12-28 起 ChinaMobile.sgmodule 已切换为镜像 Tag36/Surge 的 cmcc.sgmodule，
+# 由 .github/workflows/sync-cmcc.yml（每天北京时间 03:00）接管自动同步。
+# 移除 schedule 防止旧工作流在 04:00 覆盖新模块。
 on:
-  schedule:
-    # 每天 UTC 20:00（北京时间次日 04:00）运行一次
-    - cron: "0 20 * * *"
-  workflow_dispatch:  # 允许在 Actions 页面手动触发
+  workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
-  sync:
+  deprecated:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-
-      - name: Fetch upstream and convert to Surge module
+      - name: Notice
         run: |
-          curl -sL "https://raw.githubusercontent.com/ccyykk666/Loon-Plugin/main/plugins/china-mobile/china_mobile_ad.plugin" -o /tmp/cm_plugin.txt
-          curl -sL "https://raw.githubusercontent.com/ccyykk666/Loon-Plugin/main/plugins/china-mobile/remove_ads.js" -o /tmp/cm_upstream.js
-          python3 .github/scripts/sync-chinamobile.py /tmp/cm_plugin.txt /tmp/cm_upstream.js
-
-      - name: Commit and push if changed
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add ChinaMobile.js ChinaMobile.sgmodule
-          if ! git diff --cached --quiet; then
-            git commit -m "chore: 自动同步上游中国移动规则"
-            for i in 1 2 3 4 5; do
-              git push && exit 0
-              echo "Push conflict, rebasing and retrying ($i/5)..."
-              sleep $(( RANDOM % 10 + 2 ))
-              git pull --rebase origin main
-            done
-            git push
-          fi
+          echo "Deprecated: replaced by .github/workflows/sync-cmcc.yml"
+          exit 1
